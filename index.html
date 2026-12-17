@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QO.NESKIN | Elegance in Every Step</title>
+<title>QO.NESKIN | Նրբագեղություն՝ յուրաքանչյուր քայլում</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,9 +27,7 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   background: var(--cream);
@@ -38,9 +36,7 @@ body {
   overflow-x: hidden;
 }
 
-button, a {
-  font: inherit;
-}
+button, a { font: inherit; }
 
 a {
   color: inherit;
@@ -119,8 +115,8 @@ a {
 
 .hero h1 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(36px, 4.1vw, 52px);
-  line-height: 1.13;
+  font-size: clamp(34px, 3.5vw, 46px);
+  line-height: 1.15;
   font-weight: 500;
   color: var(--brown);
   margin-bottom: 22px;
@@ -246,11 +242,11 @@ a {
 }
 
 .product-name {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Cormorant Garamond', 'Noto Sans Armenian', serif;
   color: var(--brown);
   font-size: 23px;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: .5px;
   margin-bottom: 8px;
 }
 
@@ -271,7 +267,7 @@ a {
   text-transform: uppercase;
 }
 
-/* BRAND SECTION */
+/* BRAND */
 
 .brand-section {
   background: #eee5d9;
@@ -303,7 +299,7 @@ a {
   font-weight: 300;
 }
 
-/* INFO */
+/* INFORMATION */
 
 .info-section {
   padding: 85px 7%;
@@ -334,7 +330,7 @@ a {
 }
 
 .info-card h3 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Cormorant Garamond', 'Noto Sans Armenian', serif;
   font-size: 25px;
   font-weight: 600;
   color: var(--brown);
@@ -402,7 +398,7 @@ a {
   margin-bottom: 8px;
 }
 
-/* PRODUCT MODAL */
+/* MODAL */
 
 .modal {
   display: none;
@@ -458,7 +454,7 @@ a {
 }
 
 .modal-details h2 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Cormorant Garamond', 'Noto Sans Armenian', serif;
   color: var(--brown);
   font-size: 38px;
   font-weight: 500;
@@ -585,7 +581,7 @@ a {
   }
 
   .hero h1 {
-    font-size: 35px;
+    font-size: 33px;
     line-height: 1.15;
     margin-left: auto;
     margin-right: auto;
@@ -708,10 +704,9 @@ a {
 
 <main>
 
-  <!-- HERO -->
   <section class="hero">
     <div class="hero-content">
-      <div class="hero-small" data-i18n="heroSmall">QO.NESKIN COLLECTION</div>
+      <div class="hero-small" data-i18n="heroSmall">QO.NESKIN ՀԱՎԱՔԱԾՈՒ</div>
 
       <h1 data-i18n="heroTitle">Նրբագեղություն՝ յուրաքանչյուր քայլում</h1>
 
@@ -728,29 +723,27 @@ a {
     <div class="hero-image-wrap">
       <img
         src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331569.jpg?v=1797528154"
-        alt="QO.NESKIN collection">
+        alt="QO.NESKIN հավաքածու">
     </div>
   </section>
 
-  <!-- PRODUCTS TITLE -->
   <section class="section-intro" id="products">
-    <div class="section-eyebrow" data-i18n="collectionSmall">OUR COLLECTION</div>
+    <div class="section-eyebrow" data-i18n="collectionSmall">ՄԵՐ ՀԱՎԱՔԱԾՈՒՆ</div>
     <h2 data-i18n="collectionTitle">Մեր տեսականին</h2>
     <p data-i18n="collectionDescription">
       Ընտրիր քո նախընտրած տարբերակը և ընդգծիր քո անհատական ոճը։
     </p>
   </section>
 
-  <!-- PRODUCTS GRID -->
   <section class="products-section">
-    <div class="products-grid" id="productsGrid">
+    <div class="products-grid">
 
       <article class="product-card" onclick="openProduct(0)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141" alt="QOCHARI">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141" alt="Քոչարի">
         </div>
         <div class="product-info">
-          <h3 class="product-name">QOCHARI</h3>
+          <h3 class="product-name">Քոչարի</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -758,10 +751,10 @@ a {
 
       <article class="product-card" onclick="openProduct(1)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146" alt="YARXUSHTA">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146" alt="Յարխուշտա">
         </div>
         <div class="product-info">
-          <h3 class="product-name">YARXUSHTA</h3>
+          <h3 class="product-name">Յարխուշտա</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -769,10 +762,10 @@ a {
 
       <article class="product-card" onclick="openProduct(2)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150" alt="UZUNDARA">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150" alt="Ուզունդարա">
         </div>
         <div class="product-info">
-          <h3 class="product-name">UZUNDARA</h3>
+          <h3 class="product-name">Ուզունդարա</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -780,10 +773,10 @@ a {
 
       <article class="product-card" onclick="openProduct(3)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282" alt="BARI BAXT">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282" alt="Բարի բախտ">
         </div>
         <div class="product-info">
-          <h3 class="product-name">BARI BAXT</h3>
+          <h3 class="product-name">Բարի բախտ</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -791,10 +784,10 @@ a {
 
       <article class="product-card" onclick="openProduct(4)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287" alt="SIRO HASAK">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287" alt="Սիրո հասակ">
         </div>
         <div class="product-info">
-          <h3 class="product-name">SIRO HASAK</h3>
+          <h3 class="product-name">Սիրո հասակ</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -802,10 +795,10 @@ a {
 
       <article class="product-card" onclick="openProduct(5)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294" alt="HAZAR BARI">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294" alt="Հազար բարի">
         </div>
         <div class="product-info">
-          <h3 class="product-name">HAZAR BARI</h3>
+          <h3 class="product-name">Հազար բարի</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -813,10 +806,10 @@ a {
 
       <article class="product-card" onclick="openProduct(6)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300" alt="UZUNDARA">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300" alt="Ուզունդարա">
         </div>
         <div class="product-info">
-          <h3 class="product-name">UZUNDARA</h3>
+          <h3 class="product-name">Ուզունդարա</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -824,10 +817,10 @@ a {
 
       <article class="product-card" onclick="openProduct(7)">
         <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307" alt="AMPI CHAP">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307" alt="Ամպի չափ">
         </div>
         <div class="product-info">
-          <h3 class="product-name">AMPI CHAP</h3>
+          <h3 class="product-name">Ամպի չափ</h3>
           <div class="product-price">10.000 ֏</div>
           <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
         </div>
@@ -836,7 +829,6 @@ a {
     </div>
   </section>
 
-  <!-- ABOUT BRAND -->
   <section class="brand-section">
     <div class="brand-label">QO.NESKIN</div>
     <h2 data-i18n="brandTitle">Քո ոճը՝ քո նրբագեղությունը</h2>
@@ -847,7 +839,6 @@ a {
     </p>
   </section>
 
-  <!-- INFORMATION -->
   <section class="info-section">
     <h2 class="info-title" data-i18n="infoTitle">Կարևոր տեղեկություն</h2>
 
@@ -875,7 +866,6 @@ a {
     </div>
   </section>
 
-  <!-- INSTAGRAM -->
   <section class="instagram-section">
     <h2 data-i18n="instagramTitle">Միացիր մեր աշխարհին</h2>
     <p data-i18n="instagramText">
@@ -899,10 +889,9 @@ a {
   <p>© 2026 QO.NESKIN. All rights reserved.</p>
 </footer>
 
-<!-- PRODUCT MODAL -->
 <div class="modal" id="productModal" onclick="closeOutside(event)">
   <div class="modal-content">
-    <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+    <button class="modal-close" onclick="closeModal()" aria-label="Փակել">&times;</button>
 
     <div class="modal-image">
       <img id="modalImage" src="" alt="">
@@ -1022,37 +1011,39 @@ function setLanguage(language, button) {
   document.documentElement.lang = language;
 }
 
+/* PRODUCT DATA: ՀԱՅԵՐԵՆ ԱՆՈՒՆՆԵՐ */
+
 const products = [
   {
-    name: "QOCHARI",
+    name: "Քոչարի",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141"
   },
   {
-    name: "YARXUSHTA",
+    name: "Յարխուշտա",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146"
   },
   {
-    name: "UZUNDARA",
+    name: "Ուզունդարա",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150"
   },
   {
-    name: "BARI BAXT",
+    name: "Բարի բախտ",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282"
   },
   {
-    name: "SIRO HASAK",
+    name: "Սիրո հասակ",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287"
   },
   {
-    name: "HAZAR BARI",
+    name: "Հազար բարի",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294"
   },
   {
-    name: "UZUNDARA",
+    name: "Ուզունդարա",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300"
   },
   {
-    name: "AMPI CHAP",
+    name: "Ամպի չափ",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307"
   }
 ];
