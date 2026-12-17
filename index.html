@@ -25,9 +25,7 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   background: var(--cream);
@@ -41,9 +39,7 @@ a {
   text-decoration: none;
 }
 
-button {
-  font-family: inherit;
-}
+button { font-family: inherit; }
 
 /* HEADER */
 
@@ -98,9 +94,7 @@ header {
   gap: 55px;
 }
 
-.hero-text {
-  animation: fadeUp 1.2s ease both;
-}
+.hero-text { animation: fadeUp 1.2s ease both; }
 
 .hero-small {
   color: var(--gold);
@@ -164,15 +158,11 @@ header {
   transition: transform 1.2s ease;
 }
 
-.hero-image:hover img {
-  transform: scale(1.035);
-}
+.hero-image:hover img { transform: scale(1.035); }
 
 /* GENERAL SECTIONS */
 
-.section {
-  padding: 90px 8%;
-}
+.section { padding: 90px 8%; }
 
 .section-heading {
   text-align: center;
@@ -203,9 +193,7 @@ header {
 
 /* PRODUCTS */
 
-.products-section {
-  background: var(--white);
-}
+.products-section { background: var(--white); }
 
 .products {
   display: grid;
@@ -220,9 +208,7 @@ header {
   animation: fadeUp .8s ease both;
 }
 
-.product:hover {
-  transform: translateY(-7px);
-}
+.product:hover { transform: translateY(-7px); }
 
 .product-image {
   height: 390px;
@@ -239,13 +225,9 @@ header {
   transition: transform .8s ease;
 }
 
-.product:hover .product-image img {
-  transform: scale(1.055);
-}
+.product:hover .product-image img { transform: scale(1.055); }
 
-.product-info {
-  padding: 20px 10px 10px;
-}
+.product-info { padding: 20px 10px 10px; }
 
 .product-number {
   font-size: 10px;
@@ -326,9 +308,7 @@ header {
   transition: transform 1.1s ease;
 }
 
-.visual-card:hover img {
-  transform: scale(1.045);
-}
+.visual-card:hover img { transform: scale(1.045); }
 
 .visual-card::after {
   content: "";
@@ -369,50 +349,72 @@ header {
   line-height: 2.2;
 }
 
-/* DETAILS */
+/* DETAILS — SMALLER VERSION */
 
 .details-section {
-  padding: 90px 8%;
+  padding: 58px 8%;
   background: var(--white);
+}
+
+.details-section .section-heading {
+  margin-bottom: 30px;
+}
+
+.details-section .section-heading span {
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.details-section .section-heading h2 {
+  font-size: 34px;
+  margin-top: 8px;
+}
+
+.details-section .heading-line {
+  width: 38px;
+  margin-top: 13px;
 }
 
 .details-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  gap: 17px;
+  max-width: 900px;
+  margin: auto;
 }
 
 .detail-card {
   text-align: center;
-  padding: 35px 22px;
+  padding: 22px 16px;
   border: 1px solid #e4d8c9;
   transition: .35s;
+  background: #fffdf9;
 }
 
 .detail-card:hover {
   background: var(--cream);
-  transform: translateY(-5px);
+  transform: translateY(-4px);
 }
 
 .detail-symbol {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 30px;
+  font-size: 23px;
   color: var(--gold);
-  margin-bottom: 15px;
+  margin-bottom: 9px;
 }
 
 .detail-card h3 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 24px;
+  font-size: 20px;
   font-weight: 600;
   color: var(--brown);
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .detail-card p {
   color: #897968;
-  font-size: 11px;
-  line-height: 1.9;
+  font-size: 10px;
+  line-height: 1.8;
 }
 
 /* INSTAGRAM */
@@ -447,9 +449,7 @@ header {
   transition: .3s;
 }
 
-.instagram-button:hover {
-  background: var(--gold);
-}
+.instagram-button:hover { background: var(--gold); }
 
 /* FOOTER */
 
@@ -556,9 +556,7 @@ footer {
   transition: .3s;
 }
 
-.order-button:hover {
-  background: var(--gold);
-}
+.order-button:hover { background: var(--gold); }
 
 .close-modal {
   position: absolute;
@@ -575,14 +573,8 @@ footer {
 /* ANIMATIONS */
 
 @keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(25px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes fadeIn {
@@ -593,13 +585,9 @@ footer {
 /* MOBILE */
 
 @media(max-width: 800px) {
-  header {
-    padding: 18px 5%;
-  }
+  header { padding: 18px 5%; }
 
-  .logo {
-    font-size: 27px;
-  }
+  .logo { font-size: 27px; }
 
   .hero {
     grid-template-columns: 1fr;
@@ -607,69 +595,51 @@ footer {
     gap: 35px;
   }
 
-  .hero-text {
-    text-align: center;
-  }
+  .hero-text { text-align: center; }
 
   .hero h1 {
     margin: auto;
     font-size: 33px;
   }
 
-  .hero-line {
-    margin: 22px auto;
-  }
+  .hero-line { margin: 22px auto; }
 
-  .hero-description {
-    margin: auto;
-  }
+  .hero-description { margin: auto; }
 
-  .hero-image {
-    height: 430px;
-  }
+  .hero-image { height: 430px; }
 
-  .section {
-    padding: 70px 6%;
-  }
+  .section { padding: 70px 6%; }
 
   .products {
     grid-template-columns: repeat(2, 1fr);
     gap: 25px 13px;
   }
 
-  .product-image {
-    height: 280px;
-  }
+  .product-image { height: 280px; }
 
-  .product h3 {
-    font-size: 23px;
-  }
+  .product h3 { font-size: 23px; }
 
-  .visual-section {
-    padding: 70px 6%;
-  }
+  .visual-section { padding: 70px 6%; }
 
-  .visual-gallery {
-    gap: 15px;
-  }
+  .visual-gallery { gap: 15px; }
 
-  .visual-card {
-    height: 330px;
-  }
+  .visual-card { height: 330px; }
 
-  .details-grid {
-    grid-template-columns: 1fr;
-  }
+  .details-section { padding: 45px 6%; }
 
-  .about-section {
-    padding: 75px 8%;
-  }
+  .details-grid { gap: 12px; }
+
+  .detail-card { padding: 18px 10px; }
+
+  .detail-card h3 { font-size: 18px; }
+
+  .detail-card p { font-size: 9px; }
+
+  .about-section { padding: 75px 8%; }
 }
 
 @media(max-width: 480px) {
-  .hero-image {
-    height: 350px;
-  }
+  .hero-image { height: 350px; }
 
   .section-heading h2,
   .visual-intro h2,
@@ -678,18 +648,35 @@ footer {
     font-size: 34px;
   }
 
-  .product-image {
-    height: 230px;
-  }
+  .product-image { height: 230px; }
 
   .visual-gallery {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  .visual-card {
-    height: 420px;
+  .visual-card { height: 420px; }
+
+  .details-section .section-heading h2 { font-size: 30px; }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+    max-width: 330px;
+    gap: 12px;
   }
+
+  .detail-card {
+    padding: 17px 18px;
+  }
+
+  .detail-symbol { margin-bottom: 5px; }
+
+  .detail-card h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+  }
+
+  .detail-card p { font-size: 10px; }
 
   .modal-content {
     grid-template-columns: 1fr;
@@ -702,13 +689,9 @@ footer {
     height: 300px;
   }
 
-  .modal-info {
-    padding: 28px 25px;
-  }
+  .modal-info { padding: 28px 25px; }
 
-  .modal-info h2 {
-    font-size: 32px;
-  }
+  .modal-info h2 { font-size: 32px; }
 }
 </style>
 </head>
@@ -726,208 +709,143 @@ footer {
 
 <main>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-text">
-      <div class="hero-small" data-i18n="heroSmall">QO.NESKIN COLLECTION</div>
-      <h1 data-i18n="heroTitle">Նրբագեղություն՝ յուրաքանչյուր քայլում</h1>
-      <div class="hero-line"></div>
-      <p class="hero-description" data-i18n="heroDescription">
-        Բացահայտիր նրբագեղության և ինքնատիպ ոճի աշխարհը։
-        Յուրաքանչյուր դետալ ստեղծված է քո յուրահատուկ կերպարն ընդգծելու համար։
-      </p>
-      <a href="#products" class="hero-button" data-i18n="heroButton">ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ</a>
-    </div>
-
-    <div class="hero-image">
-      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331569.jpg?v=1797528154" alt="QO.NESKIN collection">
-    </div>
-  </section>
-
-  <!-- PRODUCTS -->
-  <section class="section products-section" id="products">
-    <div class="section-heading">
-      <span data-i18n="collectionSmall">OUR COLLECTION</span>
-      <h2 data-i18n="collectionTitle">Մեր տեսականին</h2>
-      <div class="heading-line"></div>
-    </div>
-
-    <div class="products">
-
-      <div class="product" onclick="openProduct(0)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141" alt="Քոչարի">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 01</span>
-          <h3>Քոչարի</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(1)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146" alt="Յարխուշտա">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 02</span>
-          <h3>Յարխուշտա</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(2)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150" alt="Ուզունդարա">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 03</span>
-          <h3>Ուզունդարա</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(3)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282" alt="Բարի բախտ">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 04</span>
-          <h3>Բարի բախտ</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(4)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287" alt="Սիրո հասակ">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 05</span>
-          <h3>Սիրո հասակ</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(5)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294" alt="Հազար բարի">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 06</span>
-          <h3>Հազար բարի</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(6)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300" alt="Ուզունդարա">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 07</span>
-          <h3>Ուզունդարա</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(7)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307" alt="Ամպի չափ">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 08</span>
-          <h3>Ամպի չափ</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-      <div class="product" onclick="openProduct(8)">
-        <div class="product-image">
-          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331868.jpg?v=1797531957" alt="Սիրո լեզու">
-        </div>
-        <div class="product-info">
-          <span class="product-number">№ 09</span>
-          <h3>Սիրո լեզու</h3>
-          <div class="product-price">10.000 ֏</div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- TWO NEW PHOTOS -->
-  <section class="visual-section">
-    <div class="visual-intro">
-      <span data-i18n="visualSmall">THE ART OF DETAILS</span>
-      <h2 data-i18n="visualTitle">Ոճ, որը պատմում է քո մասին</h2>
-      <p data-i18n="visualDescription">
-        Նրբագեղությունը թաքնված է մանրուքներում։
-        Բացահայտիր QO.NESKIN-ի յուրահատուկ աշխարհը։
-      </p>
-      <div class="heading-line"></div>
-    </div>
-
-    <div class="visual-gallery">
-      <div class="visual-card">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331869.jpg?v=1797532240" alt="QO.NESKIN style">
-      </div>
-
-      <div class="visual-card">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331871.jpg?v=1797532243" alt="QO.NESKIN elegance">
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about-section">
-    <span class="eyebrow" data-i18n="aboutSmall">ABOUT QO.NESKIN</span>
-    <h2 data-i18n="aboutTitle">Գեղեցկություն՝ յուրաքանչյուր դետալում</h2>
-    <p data-i18n="aboutDescription">
-      QO.NESKIN-ը ստեղծված է նրանց համար, ովքեր գնահատում են
-      նրբագեղությունը, անհատականությունն ու ինքնատիպ ոճը։
-      Մեր նպատակն է յուրաքանչյուր քայլ դարձնել ավելի գեղեցիկ՝
-      ընդգծելով քո առանձնահատուկ կերպարը։
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-small" data-i18n="heroSmall">QO.NESKIN ՀԱՎԱՔԱԾՈՒ</div>
+    <h1 data-i18n="heroTitle">Նրբագեղություն՝ յուրաքանչյուր քայլում</h1>
+    <div class="hero-line"></div>
+    <p class="hero-description" data-i18n="heroDescription">
+      Բացահայտիր նրբագեղության և ինքնատիպ ոճի աշխարհը։
+      Յուրաքանչյուր դետալ ստեղծված է քո յուրահատուկ կերպարն ընդգծելու համար։
     </p>
-  </section>
+    <a href="#products" class="hero-button" data-i18n="heroButton">ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ</a>
+  </div>
 
-  <!-- DETAILS -->
-  <section class="details-section">
-    <div class="section-heading">
-      <span data-i18n="detailsSmall">WHY QO.NESKIN</span>
-      <h2 data-i18n="detailsTitle">Մեր առանձնահատկությունները</h2>
-      <div class="heading-line"></div>
+  <div class="hero-image">
+    <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331569.jpg?v=1797528154" alt="QO.NESKIN collection">
+  </div>
+</section>
+
+<section class="section products-section" id="products">
+  <div class="section-heading">
+    <span data-i18n="collectionSmall">ՄԵՐ ՀԱՎԱՔԱԾՈՒՆ</span>
+    <h2 data-i18n="collectionTitle">Մեր տեսականին</h2>
+    <div class="heading-line"></div>
+  </div>
+
+  <div class="products">
+
+    <div class="product" onclick="openProduct(0)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141" alt="Քոչարի"></div>
+      <div class="product-info"><span class="product-number">№ 01</span><h3>Քոչարի</h3><div class="product-price">10.000 ֏</div></div>
     </div>
 
-    <div class="details-grid">
-      <div class="detail-card">
-        <div class="detail-symbol">✧</div>
-        <h3 data-i18n="detail1Title">Նրբագեղ ոճ</h3>
-        <p data-i18n="detail1Text">Յուրահատուկ դիզայն՝ քո անհատականությունն ընդգծելու համար։</p>
-      </div>
-
-      <div class="detail-card">
-        <div class="detail-symbol">❋</div>
-        <h3 data-i18n="detail2Title">Ուշադրություն դետալներին</h3>
-        <p data-i18n="detail2Text">Յուրաքանչյուր մանրուք կարևոր է գեղեցիկ կերպար ստեղծելու համար։</p>
-      </div>
-
-      <div class="detail-card">
-        <div class="detail-symbol">♡</div>
-        <h3 data-i18n="detail3Title">Քո յուրահատուկ կերպարը</h3>
-        <p data-i18n="detail3Text">Ընտրիր այն, ինչը լավագույնս արտահայտում է հենց քեզ։</p>
-      </div>
+    <div class="product" onclick="openProduct(1)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146" alt="Յարխուշտա"></div>
+      <div class="product-info"><span class="product-number">№ 02</span><h3>Յարխուշտա</h3><div class="product-price">10.000 ֏</div></div>
     </div>
-  </section>
 
-  <!-- INSTAGRAM -->
-  <section class="instagram-section">
-    <h2 data-i18n="instagramTitle">Միացիր մեր աշխարհին</h2>
-    <p data-i18n="instagramText">Հետևիր մեզ Instagram-ում և բացահայտիր նորությունները։</p>
-    <a class="instagram-button" href="https://www.instagram.com/qo.neskin/" target="_blank" rel="noopener">
-      FOLLOW US ON INSTAGRAM
-    </a>
-  </section>
+    <div class="product" onclick="openProduct(2)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150" alt="Ուզունդարա"></div>
+      <div class="product-info"><span class="product-number">№ 03</span><h3>Ուզունդարա</h3><div class="product-price">10.000 ֏</div></div>
+    </div>
+
+    <div class="product" onclick="openProduct(3)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282" alt="Բարի բախտ"></div>
+      <div class="product-info"><span class="product-number">№ 04</span><h3>Բարի բախտ</h3><div class="product-price">10.000 ֏</div></div>
+    </div>
+
+    <div class="product" onclick="openProduct(4)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287" alt="Սիրո հասակ"></div>
+      <div class="product-info"><span class="product-number">№ 05</span><h3>Սիրո հասակ</h3><div class="product-price">10.000 ֏</div></div>
+    </div>
+
+    <div class="product" onclick="openProduct(5)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294" alt="Հազար բարի"></div>
+      <div class="product-info"><span class="product-number">№ 06</span><h3>Հազար բարի</h3><div class="product-price">10.000 ֏</div></div>
+    </div>
+
+    <div class="product" onclick="openProduct(6)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300" alt="Ուզունդարա"></div>
+      <div class="product-info"><span class="product-number">№ 07</span><h3>Ուզունդարա</h3><div class="product-price">10.000 ֏</div></div>
+    </div>
+
+    <div class="product" onclick="openProduct(7)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307" alt="Ամպի չափ"></div>
+      <div class="product-info"><span class="product-number">№ 08</span><h3>Ամպի չափ</h3><div class="product-price">10.000 ֏</div></div>
+    </div>
+
+    <div class="product" onclick="openProduct(8)">
+      <div class="product-image"><img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331868.jpg?v=1797531957" alt="Սիրո լեզու"></div>
+      <div class="product-info"><span class="product-number">№ 09</span><h3>Սիրո լեզու</h3><div class="product-price">10.000 ֏</div></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="visual-section">
+  <div class="visual-intro">
+    <span data-i18n="visualSmall">ԳԵՂԵՑԿՈՒԹՅՈՒՆԸ ՄԱՆՐՈՒՔՆԵՐՈՒՄ</span>
+    <h2 data-i18n="visualTitle">Ոճ, որը պատմում է քո մասին</h2>
+    <p data-i18n="visualDescription">Նրբագեղությունը թաքնված է մանրուքներում։ Բացահայտիր QO.NESKIN-ի յուրահատուկ աշխարհը։</p>
+    <div class="heading-line"></div>
+  </div>
+
+  <div class="visual-gallery">
+    <div class="visual-card">
+      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331869.jpg?v=1797532240" alt="QO.NESKIN style">
+    </div>
+    <div class="visual-card">
+      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331871.jpg?v=1797532243" alt="QO.NESKIN elegance">
+    </div>
+  </div>
+</section>
+
+<section class="about-section">
+  <span class="eyebrow" data-i18n="aboutSmall">ՄԵՐ ՄԱՍԻՆ</span>
+  <h2 data-i18n="aboutTitle">Գեղեցկություն՝ յուրաքանչյուր դետալում</h2>
+  <p data-i18n="aboutDescription">
+    QO.NESKIN-ը ստեղծված է նրանց համար, ովքեր գնահատում են
+    նրբագեղությունը, անհատականությունն ու ինքնատիպ ոճը։
+    Մեր նպատակն է յուրաքանչյուր քայլ դարձնել ավելի գեղեցիկ՝
+    ընդգծելով քո առանձնահատուկ կերպարը։
+  </p>
+</section>
+
+<!-- ՓՈՔՐԱՑՎԱԾ ԱՌԱՆՁՆԱՀԱՏԿՈՒԹՅՈՒՆՆԵՐ -->
+<section class="details-section">
+  <div class="section-heading">
+    <span data-i18n="detailsSmall">ԻՆՉՈ՞Ւ QO.NESKIN</span>
+    <h2 data-i18n="detailsTitle">Մեր առանձնահատկությունները</h2>
+    <div class="heading-line"></div>
+  </div>
+
+  <div class="details-grid">
+    <div class="detail-card">
+      <div class="detail-symbol">✧</div>
+      <h3 data-i18n="detail1Title">Նրբագեղ ոճ</h3>
+      <p data-i18n="detail1Text">Յուրահատուկ դիզայն՝ քո անհատականությունն ընդգծելու համար։</p>
+    </div>
+
+    <div class="detail-card">
+      <div class="detail-symbol">❋</div>
+      <h3 data-i18n="detail2Title">Ուշադրություն դետալներին</h3>
+      <p data-i18n="detail2Text">Յուրաքանչյուր մանրուք կարևոր է գեղեցիկ կերպար ստեղծելու համար։</p>
+    </div>
+
+    <div class="detail-card">
+      <div class="detail-symbol">♡</div>
+      <h3 data-i18n="detail3Title">Քո յուրահատուկ կերպարը</h3>
+      <p data-i18n="detail3Text">Ընտրիր այն, ինչը լավագույնս արտահայտում է հենց քեզ։</p>
+    </div>
+  </div>
+</section>
+
+<section class="instagram-section">
+  <h2 data-i18n="instagramTitle">Միացիր մեր աշխարհին</h2>
+  <p data-i18n="instagramText">Հետևիր մեզ Instagram-ում և բացահայտիր նորությունները։</p>
+  <a class="instagram-button" href="https://www.instagram.com/qo.neskin/" target="_blank" rel="noopener">FOLLOW US ON INSTAGRAM</a>
+</section>
 
 </main>
 
@@ -936,13 +854,10 @@ footer {
   <p>© 2026 QO.NESKIN · <span data-i18n="footerText">Բոլոր իրավունքները պաշտպանված են</span></p>
 </footer>
 
-<!-- PRODUCT POPUP -->
 <div class="modal" id="productModal" onclick="closeOutside(event)">
   <div class="modal-content">
     <button class="close-modal" onclick="closeModal()" aria-label="Close">&times;</button>
-    <div class="modal-image">
-      <img id="modalImage" src="" alt="">
-    </div>
+    <div class="modal-image"><img id="modalImage" src="" alt=""></div>
     <div class="modal-info">
       <span>QO.NESKIN COLLECTION</span>
       <h2 id="modalTitle"></h2>
@@ -955,127 +870,98 @@ footer {
 
 <script>
 const products = [
-  {
-    name: "Քոչարի",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141"
-  },
-  {
-    name: "Յարխուշտա",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146"
-  },
-  {
-    name: "Ուզունդարա",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150"
-  },
-  {
-    name: "Բարի բախտ",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282"
-  },
-  {
-    name: "Սիրո հասակ",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287"
-  },
-  {
-    name: "Հազար բարի",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294"
-  },
-  {
-    name: "Ուզունդարա",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300"
-  },
-  {
-    name: "Ամպի չափ",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307"
-  },
-  {
-    name: "Սիրո լեզու",
-    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331868.jpg?v=1797531957"
-  }
+  {name:"Քոչարի",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141"},
+  {name:"Յարխուշտա",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146"},
+  {name:"Ուզունդարա",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150"},
+  {name:"Բարի բախտ",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282"},
+  {name:"Սիրո հասակ",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287"},
+  {name:"Հազար բարի",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294"},
+  {name:"Ուզունդարա",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300"},
+  {name:"Ամպի չափ",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307"},
+  {name:"Սիրո լեզու",image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331868.jpg?v=1797531957"}
 ];
 
 const translations = {
   hy: {
-    heroSmall: "QO.NESKIN ՀԱՎԱՔԱԾՈՒ",
-    heroTitle: "Նրբագեղություն՝ յուրաքանչյուր քայլում",
-    heroDescription: "Բացահայտիր նրբագեղության և ինքնատիպ ոճի աշխարհը։ Յուրաքանչյուր դետալ ստեղծված է քո յուրահատուկ կերպարն ընդգծելու համար։",
-    heroButton: "ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ",
-    collectionSmall: "ՄԵՐ ՀԱՎԱՔԱԾՈՒՆ",
-    collectionTitle: "Մեր տեսականին",
-    visualSmall: "ԳԵՂԵՑԿՈՒԹՅՈՒՆԸ ՄԱՆՐՈՒՔՆԵՐՈՒՄ",
-    visualTitle: "Ոճ, որը պատմում է քո մասին",
-    visualDescription: "Նրբագեղությունը թաքնված է մանրուքներում։ Բացահայտիր QO.NESKIN-ի յուրահատուկ աշխարհը։",
-    aboutSmall: "ՄԵՐ ՄԱՍԻՆ",
-    aboutTitle: "Գեղեցկություն՝ յուրաքանչյուր դետալում",
-    aboutDescription: "QO.NESKIN-ը ստեղծված է նրանց համար, ովքեր գնահատում են նրբագեղությունը, անհատականությունն ու ինքնատիպ ոճը։ Մեր նպատակն է յուրաքանչյուր քայլ դարձնել ավելի գեղեցիկ՝ ընդգծելով քո առանձնահատուկ կերպարը։",
-    detailsSmall: "ԻՆՉՈ՞Ւ QO.NESKIN",
-    detailsTitle: "Մեր առանձնահատկությունները",
-    detail1Title: "Նրբագեղ ոճ",
-    detail1Text: "Յուրահատուկ դիզայն՝ քո անհատականությունն ընդգծելու համար։",
-    detail2Title: "Ուշադրություն դետալներին",
-    detail2Text: "Յուրաքանչյուր մանրուք կարևոր է գեղեցիկ կերպար ստեղծելու համար։",
-    detail3Title: "Քո յուրահատուկ կերպարը",
-    detail3Text: "Ընտրիր այն, ինչը լավագույնս արտահայտում է հենց քեզ։",
-    instagramTitle: "Միացիր մեր աշխարհին",
-    instagramText: "Հետևիր մեզ Instagram-ում և բացահայտիր նորությունները։",
-    footerText: "Բոլոր իրավունքները պաշտպանված են",
-    orderButton: "ՊԱՏՎԻՐԵԼ INSTAGRAM-ՈՎ",
-    modalDescription: "QO.NESKIN հավաքածուի նրբագեղ ընտրություն։ Մանրամասների և պատվերի համար կապ հաստատիր մեզ հետ Instagram-ում։"
+    heroSmall:"QO.NESKIN ՀԱՎԱՔԱԾՈՒ",
+    heroTitle:"Նրբագեղություն՝ յուրաքանչյուր քայլում",
+    heroDescription:"Բացահայտիր նրբագեղության և ինքնատիպ ոճի աշխարհը։ Յուրաքանչյուր դետալ ստեղծված է քո յուրահատուկ կերպարն ընդգծելու համար։",
+    heroButton:"ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ",
+    collectionSmall:"ՄԵՐ ՀԱՎԱՔԱԾՈՒՆ",
+    collectionTitle:"Մեր տեսականին",
+    visualSmall:"ԳԵՂԵՑԿՈՒԹՅՈՒՆԸ ՄԱՆՐՈՒՔՆԵՐՈՒՄ",
+    visualTitle:"Ոճ, որը պատմում է քո մասին",
+    visualDescription:"Նրբագեղությունը թաքնված է մանրուքներում։ Բացահայտիր QO.NESKIN-ի յուրահատուկ աշխարհը։",
+    aboutSmall:"ՄԵՐ ՄԱՍԻՆ",
+    aboutTitle:"Գեղեցկություն՝ յուրաքանչյուր դետալում",
+    aboutDescription:"QO.NESKIN-ը ստեղծված է նրանց համար, ովքեր գնահատում են նրբագեղությունը, անհատականությունն ու ինքնատիպ ոճը։ Մեր նպատակն է յուրաքանչյուր քայլ դարձնել ավելի գեղեցիկ՝ ընդգծելով քո առանձնահատուկ կերպարը։",
+    detailsSmall:"ԻՆՉՈ՞Ւ QO.NESKIN",
+    detailsTitle:"Մեր առանձնահատկությունները",
+    detail1Title:"Նրբագեղ ոճ",
+    detail1Text:"Յուրահատուկ դիզայն՝ քո անհատականությունն ընդգծելու համար։",
+    detail2Title:"Ուշադրություն դետալներին",
+    detail2Text:"Յուրաքանչյուր մանրուք կարևոր է գեղեցիկ կերպար ստեղծելու համար։",
+    detail3Title:"Քո յուրահատուկ կերպարը",
+    detail3Text:"Ընտրիր այն, ինչը լավագույնս արտահայտում է հենց քեզ։",
+    instagramTitle:"Միացիր մեր աշխարհին",
+    instagramText:"Հետևիր մեզ Instagram-ում և բացահայտիր նորությունները։",
+    footerText:"Բոլոր իրավունքները պաշտպանված են",
+    orderButton:"ՊԱՏՎԻՐԵԼ INSTAGRAM-ՈՎ",
+    modalDescription:"QO.NESKIN հավաքածուի նրբագեղ ընտրություն։ Մանրամասների և պատվերի համար կապ հաստատիր մեզ հետ Instagram-ում։"
   },
-
   ru: {
-    heroSmall: "КОЛЛЕКЦИЯ QO.NESKIN",
-    heroTitle: "Элегантность в каждом шаге",
-    heroDescription: "Открой для себя мир элегантности и индивидуального стиля. Каждая деталь создана, чтобы подчеркнуть твою уникальность.",
-    heroButton: "ОТКРЫТЬ КОЛЛЕКЦИЮ",
-    collectionSmall: "НАША КОЛЛЕКЦИЯ",
-    collectionTitle: "Наша коллекция",
-    visualSmall: "ИСКУССТВО ДЕТАЛЕЙ",
-    visualTitle: "Стиль, который рассказывает о тебе",
-    visualDescription: "Элегантность скрывается в деталях. Открой уникальный мир QO.NESKIN.",
-    aboutSmall: "О НАС",
-    aboutTitle: "Красота в каждой детали",
-    aboutDescription: "QO.NESKIN создан для тех, кто ценит элегантность, индивидуальность и уникальный стиль. Наша цель — сделать каждый шаг красивее, подчеркивая твою особенность.",
-    detailsSmall: "ПОЧЕМУ QO.NESKIN",
-    detailsTitle: "Наши особенности",
-    detail1Title: "Элегантный стиль",
-    detail1Text: "Уникальный дизайн, подчеркивающий твою индивидуальность.",
-    detail2Title: "Внимание к деталям",
-    detail2Text: "Каждая деталь важна для создания красивого образа.",
-    detail3Title: "Твой уникальный образ",
-    detail3Text: "Выбирай то, что лучше всего отражает именно тебя.",
-    instagramTitle: "Присоединяйся к нашему миру",
-    instagramText: "Следи за нами в Instagram и открывай для себя новинки.",
-    footerText: "Все права защищены",
-    orderButton: "ЗАКАЗАТЬ В INSTAGRAM",
-    modalDescription: "Элегантный выбор из коллекции QO.NESKIN. Для подробностей и заказа свяжись с нами в Instagram."
+    heroSmall:"КОЛЛЕКЦИЯ QO.NESKIN",
+    heroTitle:"Элегантность в каждом шаге",
+    heroDescription:"Открой для себя мир элегантности и индивидуального стиля. Каждая деталь создана, чтобы подчеркнуть твою уникальность.",
+    heroButton:"ОТКРЫТЬ КОЛЛЕКЦИЮ",
+    collectionSmall:"НАША КОЛЛЕКЦИЯ",
+    collectionTitle:"Наша коллекция",
+    visualSmall:"ИСКУССТВО ДЕТАЛЕЙ",
+    visualTitle:"Стиль, который рассказывает о тебе",
+    visualDescription:"Элегантность скрывается в деталях. Открой уникальный мир QO.NESKIN.",
+    aboutSmall:"О НАС",
+    aboutTitle:"Красота в каждой детали",
+    aboutDescription:"QO.NESKIN создан для тех, кто ценит элегантность, индивидуальность и уникальный стиль. Наша цель — сделать каждый шаг красивее, подчеркивая твою особенность.",
+    detailsSmall:"ПОЧЕМУ QO.NESKIN",
+    detailsTitle:"Наши особенности",
+    detail1Title:"Элегантный стиль",
+    detail1Text:"Уникальный дизайн, подчеркивающий твою индивидуальность.",
+    detail2Title:"Внимание к деталям",
+    detail2Text:"Каждая деталь важна для создания красивого образа.",
+    detail3Title:"Твой уникальный образ",
+    detail3Text:"Выбирай то, что лучше всего отражает именно тебя.",
+    instagramTitle:"Присоединяйся к нашему миру",
+    instagramText:"Следи за нами в Instagram и открывай для себя новинки.",
+    footerText:"Все права защищены",
+    orderButton:"ЗАКАЗАТЬ В INSTAGRAM",
+    modalDescription:"Элегантный выбор из коллекции QO.NESKIN. Для подробностей и заказа свяжись с нами в Instagram."
   },
-
   en: {
-    heroSmall: "QO.NESKIN COLLECTION",
-    heroTitle: "Elegance in Every Step",
-    heroDescription: "Discover a world of elegance and individual style. Every detail is created to highlight your unique look.",
-    heroButton: "DISCOVER THE COLLECTION",
-    collectionSmall: "OUR COLLECTION",
-    collectionTitle: "Our Collection",
-    visualSmall: "THE ART OF DETAILS",
-    visualTitle: "A Style That Tells Your Story",
-    visualDescription: "Elegance lives in the details. Discover the unique world of QO.NESKIN.",
-    aboutSmall: "ABOUT US",
-    aboutTitle: "Beauty in Every Detail",
-    aboutDescription: "QO.NESKIN is created for those who appreciate elegance, individuality and unique style. Our goal is to make every step more beautiful while highlighting your individuality.",
-    detailsSmall: "WHY QO.NESKIN",
-    detailsTitle: "Our Features",
-    detail1Title: "Elegant Style",
-    detail1Text: "Unique design created to highlight your individuality.",
-    detail2Title: "Attention to Detail",
-    detail2Text: "Every detail matters when creating a beautiful look.",
-    detail3Title: "Your Unique Look",
-    detail3Text: "Choose what best expresses who you are.",
-    instagramTitle: "Join Our World",
-    instagramText: "Follow us on Instagram and discover our latest updates.",
-    footerText: "All rights reserved",
-    orderButton: "ORDER ON INSTAGRAM",
-    modalDescription: "An elegant choice from the QO.NESKIN collection. Contact us on Instagram for details and orders."
+    heroSmall:"QO.NESKIN COLLECTION",
+    heroTitle:"Elegance in Every Step",
+    heroDescription:"Discover a world of elegance and individual style. Every detail is created to highlight your unique look.",
+    heroButton:"DISCOVER THE COLLECTION",
+    collectionSmall:"OUR COLLECTION",
+    collectionTitle:"Our Collection",
+    visualSmall:"THE ART OF DETAILS",
+    visualTitle:"A Style That Tells Your Story",
+    visualDescription:"Elegance lives in the details. Discover the unique world of QO.NESKIN.",
+    aboutSmall:"ABOUT US",
+    aboutTitle:"Beauty in Every Detail",
+    aboutDescription:"QO.NESKIN is created for those who appreciate elegance, individuality and unique style. Our goal is to make every step more beautiful while highlighting your individuality.",
+    detailsSmall:"WHY QO.NESKIN",
+    detailsTitle:"Our Features",
+    detail1Title:"Elegant Style",
+    detail1Text:"Unique design created to highlight your individuality.",
+    detail2Title:"Attention to Detail",
+    detail2Text:"Every detail matters when creating a beautiful look.",
+    detail3Title:"Your Unique Look",
+    detail3Text:"Choose what best expresses who you are.",
+    instagramTitle:"Join Our World",
+    instagramText:"Follow us on Instagram and discover our latest updates.",
+    footerText:"All rights reserved",
+    orderButton:"ORDER ON INSTAGRAM",
+    modalDescription:"An elegant choice from the QO.NESKIN collection. Contact us on Instagram for details and orders."
   }
 };
 
@@ -1083,7 +969,6 @@ let currentLanguage = "hy";
 
 function setLanguage(language, button) {
   currentLanguage = language;
-
   document.documentElement.lang = language;
 
   document.querySelectorAll(".languages button").forEach(btn => {
@@ -1094,7 +979,6 @@ function setLanguage(language, button) {
 
   document.querySelectorAll("[data-i18n]").forEach(element => {
     const key = element.getAttribute("data-i18n");
-
     if (translations[language][key]) {
       element.textContent = translations[language][key];
     }
@@ -1120,15 +1004,11 @@ function closeModal() {
 }
 
 function closeOutside(event) {
-  if (event.target.id === "productModal") {
-    closeModal();
-  }
+  if (event.target.id === "productModal") closeModal();
 }
 
 document.addEventListener("keydown", function(event) {
-  if (event.key === "Escape") {
-    closeModal();
-  }
+  if (event.key === "Escape") closeModal();
 });
 </script>
 
