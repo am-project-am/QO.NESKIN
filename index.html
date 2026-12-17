@@ -4,494 +4,513 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QO.NESKIN | Skincare Boutique</title>
 
-<title>QO.NESKIN | Official Store</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Noto+Sans+Armenian:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Noto+Sans+Armenian:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #faf8f5;
-  --cream: #f0eae3;
-  --dark: #29231f;
-  --brown: #796454;
-  --muted: #91857b;
-  --white: #ffffff;
+  --bg:#faf8f5;
+  --cream:#f0e9e1;
+  --dark:#302821;
+  --brown:#907761;
+  --muted:#94877c;
+  --line:#e8dfd6;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html {scroll-behavior:smooth;}
 
 body {
-  background: var(--bg);
-  color: var(--dark);
-  font-family: 'Montserrat', 'Noto Sans Armenian', sans-serif;
-  overflow-x: hidden;
+  background:var(--bg);
+  color:var(--dark);
+  font-family:Montserrat,'Noto Sans Armenian',sans-serif;
 }
 
-button, a {
-  -webkit-tap-highlight-color: transparent;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
+a {text-decoration:none;color:inherit;}
 
 /* HEADER */
 
 header {
-  width: 100%;
-  padding: 20px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: rgba(250,248,245,.96);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  border-bottom: 1px solid #e9e1d9;
-  backdrop-filter: blur(12px);
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(250,248,245,.96);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--line);
+  padding:20px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
 }
 
 .logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 28px;
-  letter-spacing: 5px;
-  font-weight: 600;
+  font-family:'Playfair Display',serif;
+  font-size:27px;
+  letter-spacing:5px;
 }
 
-.logo span {
-  color: var(--brown);
+.logo span {color:var(--brown);}
+
+nav {
+  display:flex;
+  gap:30px;
 }
 
-.nav {
-  display: flex;
-  gap: 30px;
-  align-items: center;
+nav a {
+  font-size:10px;
+  letter-spacing:2px;
+  transition:.3s;
 }
 
-.nav a {
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  transition: .3s;
-}
-
-.nav a:hover {
-  color: var(--brown);
-}
+nav a:hover {color:var(--brown);}
 
 .language {
-  background: transparent;
-  border: 1px solid #cfc2b6;
-  padding: 9px 12px;
-  color: var(--dark);
-  font-family: inherit;
-  font-size: 11px;
-  cursor: pointer;
-  outline: none;
+  background:transparent;
+  border:1px solid #cdbcae;
+  padding:9px 12px;
+  cursor:pointer;
+  font-family:inherit;
 }
 
 /* HERO */
 
 .hero {
-  min-height: 590px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 100px 20px;
+  min-height:570px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  padding:70px 20px;
   background:
-    linear-gradient(rgba(35,28,24,.30),rgba(35,28,24,.35)),
-    url('https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141') center 45%/cover;
-  color: white;
-  animation: heroAppear 1.3s ease;
+    linear-gradient(rgba(30,24,20,.35),rgba(30,24,20,.38)),
+    url('https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141') center/cover;
 }
 
-.hero-content {
-  max-width: 750px;
-}
-
-.hero-small {
-  font-size: 11px;
-  letter-spacing: 6px;
-  margin-bottom: 25px;
+.hero small {
+  letter-spacing:6px;
+  font-size:11px;
 }
 
 .hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 8vw, 90px);
-  letter-spacing: 8px;
-  font-weight: 400;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(48px,8vw,88px);
+  font-weight:400;
+  letter-spacing:8px;
+  margin:25px 0;
 }
 
 .hero p {
-  font-size: 12px;
-  letter-spacing: 3px;
-  margin-top: 22px;
-  line-height: 2;
+  font-size:12px;
+  letter-spacing:2px;
+  line-height:2;
 }
 
-.hero-btn {
-  display: inline-block;
-  margin-top: 38px;
-  padding: 16px 36px;
-  border: 1px solid white;
-  color: white;
-  font-size: 10px;
-  letter-spacing: 3px;
-  transition: .4s;
+.hero a {
+  display:inline-block;
+  border:1px solid white;
+  padding:16px 35px;
+  margin-top:35px;
+  font-size:10px;
+  letter-spacing:3px;
+  transition:.3s;
 }
 
-.hero-btn:hover {
-  background: white;
-  color: var(--dark);
+.hero a:hover {
+  background:white;
+  color:var(--dark);
 }
 
-/* GENERAL */
+/* INTRO */
 
-.section {
-  padding: 95px 7%;
+.intro {
+  padding:85px 20px 35px;
+  text-align:center;
 }
 
-.section-heading {
-  text-align: center;
-  margin-bottom: 55px;
+.intro span {
+  color:var(--brown);
+  font-size:10px;
+  letter-spacing:5px;
 }
 
-.section-heading span {
-  font-size: 10px;
-  letter-spacing: 5px;
-  color: var(--brown);
+.intro h2 {
+  font-family:'Playfair Display',serif;
+  font-size:43px;
+  font-weight:400;
+  margin:18px 0;
 }
 
-.section-heading h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(32px, 5vw, 46px);
-  font-weight: 400;
-  margin-top: 15px;
+.intro p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:2;
 }
 
-.section-heading p {
-  font-size: 12px;
-  color: var(--muted);
-  margin-top: 15px;
-  line-height: 2;
-}
-
-/* PRODUCTS */
+/* THREE PRODUCTS */
 
 .products {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 35px 24px;
+  padding:45px 7% 100px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:27px;
 }
 
 .product {
-  text-align: center;
-  animation: fadeUp .9s ease both;
+  cursor:pointer;
+  text-align:center;
+  animation:appear .8s ease both;
 }
 
-.product-image {
-  overflow: hidden;
-  background: #f0ece7;
-  position: relative;
+.product:nth-child(2) {animation-delay:.15s;}
+.product:nth-child(3) {animation-delay:.3s;}
+
+.product-photo {
+  height:450px;
+  overflow:hidden;
+  background:#eee8e1;
+  position:relative;
 }
 
-.product-image img {
-  width: 100%;
-  height: 390px;
-  object-fit: cover;
-  display: block;
-  transition: transform .8s cubic-bezier(.2,.7,.2,1);
+.product-photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition:transform .9s ease;
 }
 
-.product:hover .product-image img {
-  transform: scale(1.045);
+.product:hover img {
+  transform:scale(1.06);
 }
 
 .product-info {
-  padding: 22px 10px 10px;
+  padding:25px 10px;
 }
 
-.product-name {
-  font-family: 'Playfair Display', serif;
-  font-size: 20px;
-  letter-spacing: 1px;
-  font-weight: 500;
+.product-info small {
+  color:var(--brown);
+  font-size:9px;
+  letter-spacing:3px;
 }
 
-.product-price {
-  font-size: 13px;
-  letter-spacing: 2px;
-  margin-top: 12px;
-  color: var(--brown);
-  font-weight: 600;
+.product-info h3 {
+  font-family:'Playfair Display',serif;
+  font-weight:400;
+  font-size:23px;
+  margin:12px 0;
 }
 
-.order-btn {
-  display: inline-block;
-  margin-top: 18px;
-  border: 1px solid #b9a99a;
-  padding: 12px 25px;
-  font-size: 9px;
-  letter-spacing: 2px;
-  transition: .3s;
+.price {
+  color:#806b58;
+  font-size:14px;
+  letter-spacing:2px;
+  font-weight:600;
 }
 
-.order-btn:hover {
-  background: var(--dark);
-  border-color: var(--dark);
-  color: white;
+.view {
+  display:inline-block;
+  margin-top:18px;
+  padding:12px 25px;
+  border:1px solid #b9a796;
+  font-size:9px;
+  letter-spacing:2px;
+  transition:.3s;
+}
+
+.product:hover .view {
+  background:var(--dark);
+  color:white;
+  border-color:var(--dark);
 }
 
 /* ABOUT */
 
 .about {
-  background: var(--cream);
-  text-align: center;
+  background:var(--cream);
+  text-align:center;
+  padding:90px 25px;
 }
 
-.about-content {
-  max-width: 760px;
-  margin: auto;
+.about span {
+  font-size:10px;
+  letter-spacing:5px;
+  color:var(--brown);
 }
 
-.about-content h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 43px;
-  font-weight: 400;
-  margin-bottom: 25px;
+.about h2 {
+  font-family:'Playfair Display',serif;
+  font-weight:400;
+  font-size:40px;
+  margin:20px 0;
 }
 
-.about-content p {
-  color: #71665d;
-  font-size: 13px;
-  line-height: 2.3;
-  font-weight: 300;
+.about p {
+  max-width:720px;
+  margin:auto;
+  font-size:12px;
+  color:#766b61;
+  line-height:2.3;
 }
 
-/* INFO */
+/* INFORMATION */
+
+.information {
+  padding:85px 7%;
+}
+
+.information-heading {
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:38px;
+  font-weight:400;
+  margin-bottom:45px;
+}
 
 .info-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
 }
 
 .info-card {
-  padding: 42px 25px;
-  text-align: center;
-  background: white;
-  border: 1px solid #eee6de;
-  transition: .4s;
+  text-align:center;
+  padding:40px 23px;
+  background:white;
+  border:1px solid var(--line);
+  transition:.3s;
 }
 
 .info-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 35px rgba(65,48,35,.07);
+  transform:translateY(-6px);
 }
 
-.info-icon {
-  font-size: 27px;
-  margin-bottom: 20px;
+.info-card .symbol {
+  font-size:27px;
+  color:var(--brown);
+  margin-bottom:20px;
 }
 
 .info-card h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 23px;
-  font-weight: 400;
-  margin-bottom: 15px;
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  font-weight:400;
+  margin-bottom:15px;
 }
 
 .info-card p {
-  font-size: 11px;
-  color: var(--muted);
-  line-height: 2.1;
+  font-size:11px;
+  line-height:2.2;
+  color:var(--muted);
 }
 
 /* INSTAGRAM */
 
 .instagram {
-  background: #eee7df;
-  text-align: center;
-  padding: 85px 20px;
+  padding:85px 20px;
+  text-align:center;
+  background:#eee7df;
 }
 
 .instagram h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 43px;
-  font-weight: 400;
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  font-weight:400;
 }
 
 .instagram p {
-  margin-top: 15px;
-  color: #76685c;
-  font-size: 12px;
-  letter-spacing: 1px;
+  font-size:12px;
+  color:#76685c;
+  margin-top:18px;
+  line-height:2;
 }
 
-.insta-btn {
-  display: inline-block;
-  margin-top: 30px;
-  background: var(--dark);
-  color: white;
-  padding: 16px 35px;
-  font-size: 10px;
-  letter-spacing: 3px;
-  transition: .3s;
-}
-
-.insta-btn:hover {
-  background: var(--brown);
+.instagram a {
+  display:inline-block;
+  margin-top:28px;
+  padding:16px 35px;
+  background:var(--dark);
+  color:white;
+  font-size:10px;
+  letter-spacing:3px;
 }
 
 /* FOOTER */
 
 footer {
-  background: #29231f;
-  color: #eee5dc;
-  padding: 55px 20px 25px;
-  text-align: center;
+  background:#302821;
+  color:#f7eee5;
+  text-align:center;
+  padding:50px 20px 25px;
 }
 
 .footer-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 35px;
-  letter-spacing: 6px;
+  font-family:'Playfair Display',serif;
+  font-size:32px;
+  letter-spacing:6px;
 }
 
-.footer-text {
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: #b6a99e;
-  margin-top: 15px;
-}
-
-.footer-links {
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  margin: 28px 0;
-  font-size: 10px;
+footer p {
+  color:#c0b2a5;
+  font-size:10px;
+  letter-spacing:2px;
+  margin:17px 0 25px;
 }
 
 .copyright {
-  border-top: 1px solid #51473f;
-  padding-top: 22px;
-  color: #a99c91;
-  font-size: 9px;
-  letter-spacing: 1px;
+  border-top:1px solid #574b40;
+  padding-top:22px;
+  font-size:9px;
+  color:#b5a89b;
 }
 
-/* ANIMATIONS */
+/* PRODUCT POPUP */
 
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
+.popup {
+  position:fixed;
+  inset:0;
+  background:rgba(25,20,17,.82);
+  z-index:9999;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  backdrop-filter:blur(8px);
 }
 
-@keyframes heroAppear {
-  from { opacity: 0; }
-  to { opacity: 1; }
+.popup.active {
+  display:flex;
+  animation:fade .3s ease;
 }
 
-/* RESPONSIVE */
+.popup-box {
+  position:relative;
+  background:#faf7f2;
+  width:100%;
+  max-width:850px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  max-height:90vh;
+  overflow:auto;
+  animation:rise .4s ease;
+}
 
-@media(max-width: 850px) {
-  header {
-    padding: 17px 5%;
+.popup-box img {
+  width:100%;
+  height:520px;
+  object-fit:cover;
+}
+
+.popup-info {
+  padding:45px 35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.popup-info small {
+  color:var(--brown);
+  letter-spacing:4px;
+  font-size:10px;
+}
+
+.popup-info h2 {
+  font-family:'Playfair Display',serif;
+  font-size:35px;
+  font-weight:400;
+  margin:20px 0;
+}
+
+.popup-info p {
+  font-size:12px;
+  line-height:2.2;
+  color:#82766c;
+}
+
+.popup-price {
+  font-size:19px;
+  margin-top:25px;
+  color:var(--brown);
+  letter-spacing:2px;
+}
+
+.popup-order {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+  padding:16px 12px;
+  font-size:10px;
+  letter-spacing:2px;
+  margin-top:28px;
+}
+
+.close {
+  position:absolute;
+  right:15px;
+  top:10px;
+  background:none;
+  border:none;
+  font-size:32px;
+  cursor:pointer;
+  z-index:5;
+  color:#514238;
+}
+
+@keyframes fade {
+  from{opacity:0}
+  to{opacity:1}
+}
+
+@keyframes rise {
+  from{opacity:0;transform:translateY(25px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes appear {
+  from{opacity:0;transform:translateY(25px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:800px) {
+  header {flex-wrap:wrap;gap:15px;}
+  nav {gap:15px;}
+  .products {grid-template-columns:repeat(2,1fr);}
+  .product-photo {height:340px;}
+}
+
+@media(max-width:560px) {
+  header {padding:15px 5%;}
+  .logo {font-size:22px;letter-spacing:3px;}
+  nav {
+    order:3;
+    width:100%;
+    justify-content:center;
+    gap:20px;
   }
-
-  .nav {
-    gap: 13px;
-  }
-
-  .nav a {
-    font-size: 8px;
-    letter-spacing: 1px;
-  }
-
+  nav a {font-size:8px;letter-spacing:1px;}
+  .hero {min-height:440px;}
+  .hero h1 {letter-spacing:4px;}
+  .intro h2 {font-size:34px;}
   .products {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns:1fr;
+    padding:30px 7% 65px;
+    gap:35px;
   }
-
-  .product-image img {
-    height: 320px;
+  .product-photo {height:420px;}
+  .info-grid {grid-template-columns:1fr;}
+  .popup-box {
+    grid-template-columns:1fr;
+    max-width:390px;
   }
-}
-
-@media(max-width: 560px) {
-  header {
-    flex-wrap: wrap;
-    gap: 15px;
-    justify-content: space-between;
-  }
-
-  .logo {
-    font-size: 23px;
-  }
-
-  .nav {
-    order: 3;
-    width: 100%;
-    justify-content: center;
-    gap: 22px;
-  }
-
-  .hero {
-    min-height: 470px;
-  }
-
-  .hero h1 {
-    letter-spacing: 4px;
-  }
-
-  .section {
-    padding: 65px 5%;
-  }
-
-  .products {
-    gap: 28px 12px;
-  }
-
-  .product-image img {
-    height: 230px;
-  }
-
-  .product-name {
-    font-size: 17px;
-  }
-
-  .product-info {
-    padding: 15px 3px;
-  }
-
-  .order-btn {
-    padding: 10px 12px;
-    font-size: 8px;
-  }
-
-  .info-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .about-content h2,
-  .instagram h2 {
-    font-size: 34px;
-  }
-
-  .footer-links {
-    flex-wrap: wrap;
-  }
+  .popup-box img {height:290px;}
+  .popup-info {padding:25px;}
+  .popup-info h2 {font-size:28px;}
 }
 </style>
 </head>
@@ -501,365 +520,269 @@ footer {
 <header>
   <a href="#" class="logo">QO<span>.</span>NESKIN</a>
 
-  <nav class="nav">
-    <a href="#home" data-i18n="navHome">Գլխավոր</a>
-    <a href="#shop" data-i18n="navShop">Տեսականի</a>
-    <a href="#about" data-i18n="navAbout">Մեր մասին</a>
-    <a href="#contact" data-i18n="navContact">Կապ</a>
+  <nav>
+    <a href="#home" data-t="home">Գլխավոր</a>
+    <a href="#shop" data-t="shop">Տեսականի</a>
+    <a href="#about" data-t="about">Մեր մասին</a>
+    <a href="#contact" data-t="contact">Կապ</a>
   </nav>
 
-  <select class="language" id="language" aria-label="Language">
+  <select class="language" id="language">
     <option value="hy">HY</option>
     <option value="ru">RU</option>
     <option value="en">EN</option>
   </select>
 </header>
 
-<!-- HERO -->
-
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="hero-small" data-i18n="heroSmall">BEAUTY IN EVERY DETAIL</div>
+  <div>
+    <small>BEAUTY IN EVERY DETAIL</small>
     <h1>QO.NESKIN</h1>
-    <p data-i18n="heroText">Գեղեցկություն, նրբություն և յուրահատուկ ոճ</p>
-    <a href="#shop" class="hero-btn" data-i18n="heroButton">ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ</a>
+    <p data-t="hero">Գեղեցկություն, նրբություն և խնամք՝ ամեն օր</p>
+    <a href="#shop" data-t="discover">ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ</a>
   </div>
 </section>
 
-<!-- PRODUCTS -->
-
-<section class="section" id="shop">
-
-  <div class="section-heading">
-    <span>QO.NESKIN COLLECTION</span>
-    <h2 data-i18n="shopTitle">Մեր տեսականին</h2>
-    <p data-i18n="shopText">Ընտրեք Ձեզ դուր եկած ապրանքը և պատվիրեք Instagram-ի միջոցով։</p>
-  </div>
-
-  <div class="products">
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141" alt="QO.NESKIN Product 1" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №01</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146" alt="QO.NESKIN Product 2" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №02</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150" alt="QO.NESKIN Product 3" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №03</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331569.jpg?v=1797528154" alt="QO.NESKIN Product 4" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №04</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331571.jpg?v=1797528282" alt="QO.NESKIN Product 5" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №05</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331572.jpg?v=1797528287" alt="QO.NESKIN Product 6" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №06</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331573.jpg?v=1797528294" alt="QO.NESKIN Product 7" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №07</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331574.jpg?v=1797528300" alt="QO.NESKIN Product 8" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №08</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307" alt="QO.NESKIN Product 9" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №09</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331577.jpg?v=1797528454" alt="QO.NESKIN Product 10" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №10</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331578.jpg?v=1797528458" alt="QO.NESKIN Product 11" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №11</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-image">
-        <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331580.jpg?v=1797528463" alt="QO.NESKIN Product 12" loading="lazy">
-      </div>
-      <div class="product-info">
-        <div class="product-name">QO.NESKIN №12</div>
-        <div class="product-price">10.000 ֏</div>
-        <a class="order-btn" href="https://www.instagram.com/qo.neskin/" target="_blank" data-i18n="order">ՊԱՏՎԻՐԵԼ</a>
-      </div>
-    </div>
-
-  </div>
+<section class="intro" id="shop">
+  <span>THE QO.NESKIN COLLECTION</span>
+  <h2 data-t="collection">Մաշկի խնամքի տեսականի</h2>
+  <p data-t="introText">Բացահայտեք մեր ընտրված տեսականին։</p>
 </section>
 
-<!-- ABOUT -->
+<section class="products">
 
-<section class="section about" id="about">
-  <div class="about-content">
-    <span>OUR STORY</span>
-    <h2 data-i18n="aboutTitle">Բարի գալուստ QO.NESKIN</h2>
-    <p data-i18n="aboutText">
-      QO.NESKIN-ը ստեղծված է նրանց համար, ովքեր գնահատում են գեղեցկությունը, որակը և նրբագեղությունը։ Մեր նպատակն է առաջարկել խնամքով ընտրված ապրանքներ՝ համադրելով գեղեցիկ ոճը և հաճելի գնումների փորձը։ Մենք հավատում ենք, որ գեղեցկությունը սկսվում է մանրուքներից։
-    </p>
+  <div class="product" onclick="openProduct(0)">
+    <div class="product-photo">
+      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141" alt="QO.NESKIN skincare product 01">
+    </div>
+    <div class="product-info">
+      <small>QO.NESKIN COLLECTION</small>
+      <h3>QO.NESKIN №01</h3>
+      <div class="price">10.000 ֏</div>
+      <span class="view" data-t="view">ԴԻՏԵԼ ԱՎԵԼԻՆ</span>
+    </div>
   </div>
+
+  <div class="product" onclick="openProduct(1)">
+    <div class="product-photo">
+      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146" alt="QO.NESKIN skincare product 02">
+    </div>
+    <div class="product-info">
+      <small>QO.NESKIN COLLECTION</small>
+      <h3>QO.NESKIN №02</h3>
+      <div class="price">10.000 ֏</div>
+      <span class="view" data-t="view">ԴԻՏԵԼ ԱՎԵԼԻՆ</span>
+    </div>
+  </div>
+
+  <div class="product" onclick="openProduct(2)">
+    <div class="product-photo">
+      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150" alt="QO.NESKIN skincare product 03">
+    </div>
+    <div class="product-info">
+      <small>QO.NESKIN COLLECTION</small>
+      <h3>QO.NESKIN №03</h3>
+      <div class="price">10.000 ֏</div>
+      <span class="view" data-t="view">ԴԻՏԵԼ ԱՎԵԼԻՆ</span>
+    </div>
+  </div>
+
 </section>
 
-<!-- IMPORTANT INFORMATION -->
+<section class="about" id="about">
+  <span>OUR PHILOSOPHY</span>
+  <h2 data-t="aboutTitle">Բարի գալուստ QO.NESKIN</h2>
+  <p data-t="aboutText">
+    QO.NESKIN-ը մաշկի խնամքի բրենդ է՝ ստեղծված գեղեցկությունը,
+    նրբությունն ու խնամքը մեկտեղելու համար։ Մենք կարևորում ենք
+    որակը, մանրուքները և յուրաքանչյուր հաճախորդի հաճելի փորձը։
+  </p>
+</section>
 
-<section class="section">
-  <div class="section-heading">
-    <span>QO.NESKIN SERVICE</span>
-    <h2 data-i18n="infoTitle">Կարևոր տեղեկություն</h2>
-  </div>
+<section class="information">
+  <h2 class="information-heading" data-t="important">Կարևոր տեղեկություն</h2>
 
   <div class="info-grid">
-
     <div class="info-card">
-      <div class="info-icon">♡</div>
-      <h3 data-i18n="info1Title">Ինչպես պատվիրել</h3>
-      <p data-i18n="info1Text">
-        Ընտրեք Ձեզ դուր եկած ապրանքը, անցեք մեր Instagram էջ և գրեք մեզ՝ պատվերը ձևակերպելու համար։
-      </p>
+      <div class="symbol">♡</div>
+      <h3 data-t="orderTitle">Պատվերներ</h3>
+      <p data-t="orderText">Ընտրեք ապրանքը և գրեք մեզ Instagram-ում՝ պատվեր ձևակերպելու համար։</p>
     </div>
 
     <div class="info-card">
-      <div class="info-icon">✧</div>
-      <h3 data-i18n="info2Title">Առաքում</h3>
-      <p data-i18n="info2Text">
-        Առաքման պայմաններն ու արժեքը կարող եք ճշտել մեզ հետ Instagram-ի միջոցով։
-      </p>
+      <div class="symbol">✧</div>
+      <h3 data-t="deliveryTitle">Առաքում</h3>
+      <p data-t="deliveryText">Առաքման պայմանների և արժեքի մասին տեղեկացեք մեզանից։</p>
     </div>
 
     <div class="info-card">
-      <div class="info-icon">◇</div>
-      <h3 data-i18n="info3Title">Վճարում</h3>
-      <p data-i18n="info3Text">
-        Վճարման հասանելի տարբերակների մասին տեղեկությունը կտրամադրվի պատվերի ձևակերպման ընթացքում։
-      </p>
+      <div class="symbol">◇</div>
+      <h3 data-t="paymentTitle">Վճարում</h3>
+      <p data-t="paymentText">Վճարման տարբերակները կարող եք ճշտել պատվերի ժամանակ։</p>
     </div>
-
   </div>
 </section>
 
-<!-- INSTAGRAM -->
-
 <section class="instagram" id="contact">
-  <span>FOLLOW OUR WORLD</span>
-  <h2 data-i18n="instaTitle">Միացեք QO.NESKIN-ին</h2>
-  <p data-i18n="instaText">Հետևեք մեզ Instagram-ում՝ նորություններին և տեսականուն ծանոթանալու համար։</p>
-
-  <a href="https://www.instagram.com/qo.neskin/"
-     target="_blank"
-     class="insta-btn">
-     @QO.NESKIN
-  </a>
+  <h2 data-t="instagramTitle">Միացեք մեր աշխարհին</h2>
+  <p data-t="instagramText">Հետևեք QO.NESKIN-ին Instagram-ում։</p>
+  <a href="https://www.instagram.com/qo.neskin/" target="_blank">@QO.NESKIN</a>
 </section>
-
-<!-- FOOTER -->
 
 <footer>
   <div class="footer-logo">QO.NESKIN</div>
-
-  <div class="footer-text" data-i18n="footerText">
-    BEAUTY • QUALITY • ELEGANCE
-  </div>
-
-  <div class="footer-links">
-    <a href="#home" data-i18n="navHome">Գլխավոր</a>
-    <a href="#shop" data-i18n="navShop">Տեսականի</a>
-    <a href="#about" data-i18n="navAbout">Մեր մասին</a>
-    <a href="https://www.instagram.com/qo.neskin/" target="_blank">Instagram</a>
-  </div>
-
-  <div class="copyright">
-    © 2026 QO.NESKIN. ALL RIGHTS RESERVED.
-  </div>
+  <p>BEAUTY • CARE • ELEGANCE</p>
+  <div class="copyright">© 2026 QO.NESKIN. ALL RIGHTS RESERVED.</div>
 </footer>
 
+<!-- POPUP -->
+
+<div class="popup" id="popup" onclick="outsideClose(event)">
+  <div class="popup-box">
+    <button class="close" onclick="closeProduct()">×</button>
+    <img id="popupImg" src="" alt="QO.NESKIN product">
+    <div class="popup-info">
+      <small>QO.NESKIN COLLECTION</small>
+      <h2 id="popupName"></h2>
+      <p id="popupDescription"></p>
+      <div class="popup-price">10.000 ֏</div>
+      <a href="https://www.instagram.com/qo.neskin/"
+         target="_blank"
+         class="popup-order"
+         data-t="popupOrder">ՊԱՏՎԻՐԵԼ INSTAGRAM-ՈՎ</a>
+    </div>
+  </div>
+</div>
+
 <script>
+const products = [
+  {
+    image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331563.jpg?v=1797528141",
+    name:"QO.NESKIN №01"
+  },
+  {
+    image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331564.jpg?v=1797528146",
+    name:"QO.NESKIN №02"
+  },
+  {
+    image:"https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331566.jpg?v=1797528150",
+    name:"QO.NESKIN №03"
+  }
+];
+
 const translations = {
-
-hy: {
-  navHome: "Գլխավոր",
-  navShop: "Տեսականի",
-  navAbout: "Մեր մասին",
-  navContact: "Կապ",
-  heroSmall: "BEAUTY IN EVERY DETAIL",
-  heroText: "Գեղեցկություն, նրբություն և յուրահատուկ ոճ",
-  heroButton: "ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ",
-  shopTitle: "Մեր տեսականին",
-  shopText: "Ընտրեք Ձեզ դուր եկած ապրանքը և պատվիրեք Instagram-ի միջոցով։",
-  order: "ՊԱՏՎԻՐԵԼ",
-  aboutTitle: "Բարի գալուստ QO.NESKIN",
-  aboutText: "QO.NESKIN-ը ստեղծված է նրանց համար, ովքեր գնահատում են գեղեցկությունը, որակը և նրբագեղությունը։ Մեր նպատակն է առաջարկել խնամքով ընտրված ապրանքներ՝ համադրելով գեղեցիկ ոճը և հաճելի գնումների փորձը։ Մենք հավատում ենք, որ գեղեցկությունը սկսվում է մանրուքներից։",
-  infoTitle: "Կարևոր տեղեկություն",
-  info1Title: "Ինչպես պատվիրել",
-  info1Text: "Ընտրեք Ձեզ դուր եկած ապրանքը, անցեք մեր Instagram էջ և գրեք մեզ՝ պատվերը ձևակերպելու համար։",
-  info2Title: "Առաքում",
-  info2Text: "Առաքման պայմաններն ու արժեքը կարող եք ճշտել մեզ հետ Instagram-ի միջոցով։",
-  info3Title: "Վճարում",
-  info3Text: "Վճարման հասանելի տարբերակների մասին տեղեկությունը կտրամադրվի պատվերի ձևակերպման ընթացքում։",
-  instaTitle: "Միացեք QO.NESKIN-ին",
-  instaText: "Հետևեք մեզ Instagram-ում՝ նորություններին և տեսականուն ծանոթանալու համար։",
-  footerText: "ԳԵՂԵՑԿՈՒԹՅՈՒՆ • ՈՐԱԿ • ՆՐԲԱԳԵՂՈՒԹՅՈՒՆ"
-},
-
-ru: {
-  navHome: "Главная",
-  navShop: "Каталог",
-  navAbout: "О нас",
-  navContact: "Контакты",
-  heroSmall: "BEAUTY IN EVERY DETAIL",
-  heroText: "Красота, нежность и неповторимый стиль",
-  heroButton: "СМОТРЕТЬ КОЛЛЕКЦИЮ",
-  shopTitle: "Наша коллекция",
-  shopText: "Выберите понравившийся товар и оформите заказ через Instagram.",
-  order: "ЗАКАЗАТЬ",
-  aboutTitle: "Добро пожаловать в QO.NESKIN",
-  aboutText: "QO.NESKIN создан для тех, кто ценит красоту, качество и элегантность. Наша цель — предлагать тщательно отобранные товары, сочетая красивый стиль и приятный опыт покупок. Мы верим, что красота начинается с деталей.",
-  infoTitle: "Важная информация",
-  info1Title: "Как заказать",
-  info1Text: "Выберите понравившийся товар, перейдите на нашу страницу Instagram и напишите нам для оформления заказа.",
-  info2Title: "Доставка",
-  info2Text: "Условия и стоимость доставки можно уточнить у нас через Instagram.",
-  info3Title: "Оплата",
-  info3Text: "Информация о доступных способах оплаты предоставляется при оформлении заказа.",
-  instaTitle: "Присоединяйтесь к QO.NESKIN",
-  instaText: "Подписывайтесь на нас в Instagram, чтобы следить за новостями и новинками.",
-  footerText: "КРАСОТА • КАЧЕСТВО • ЭЛЕГАНТНОСТЬ"
-},
-
-en: {
-  navHome: "Home",
-  navShop: "Collection",
-  navAbout: "About Us",
-  navContact: "Contact",
-  heroSmall: "BEAUTY IN EVERY DETAIL",
-  heroText: "Beauty, elegance and a unique style",
-  heroButton: "EXPLORE COLLECTION",
-  shopTitle: "Our Collection",
-  shopText: "Choose your favorite item and place your order through Instagram.",
-  order: "ORDER NOW",
-  aboutTitle: "Welcome to QO.NESKIN",
-  aboutText: "QO.NESKIN is created for those who appreciate beauty, quality and elegance. Our goal is to offer carefully selected products, combining beautiful style with a pleasant shopping experience. We believe that beauty begins with the details.",
-  infoTitle: "Important Information",
-  info1Title: "How to Order",
-  info1Text: "Choose your favorite item, visit our Instagram page and send us a message to place your order.",
-  info2Title: "Delivery",
-  info2Text: "Please contact us through Instagram for delivery conditions and costs.",
-  info3Title: "Payment",
-  info3Text: "Information about available payment methods will be provided during the ordering process.",
-  instaTitle: "Join the QO.NESKIN world",
-  instaText: "Follow us on Instagram to discover our latest news and collections.",
-  footerText: "BEAUTY • QUALITY • ELEGANCE"
-}
-
+  hy:{
+    home:"Գլխավոր",shop:"Տեսականի",about:"Մեր մասին",contact:"Կապ",
+    hero:"Գեղեցկություն, նրբություն և խնամք՝ ամեն օր",
+    discover:"ԲԱՑԱՀԱՅՏԵԼ ՏԵՍԱԿԱՆԻՆ",
+    collection:"Մաշկի խնամքի տեսականի",
+    introText:"Բացահայտեք մեր ընտրված տեսականին։",
+    view:"ԴԻՏԵԼ ԱՎԵԼԻՆ",
+    aboutTitle:"Բարի գալուստ QO.NESKIN",
+    aboutText:"QO.NESKIN-ը մաշկի խնամքի բրենդ է՝ ստեղծված գեղեցկությունը, նրբությունն ու խնամքը մեկտեղելու համար։ Մենք կարևորում ենք որակը, մանրուքները և յուրաքանչյուր հաճախորդի հաճելի փորձը։",
+    important:"Կարևոր տեղեկություն",
+    orderTitle:"Պատվերներ",
+    orderText:"Ընտրեք ապրանքը և գրեք մեզ Instagram-ում՝ պատվեր ձևակերպելու համար։",
+    deliveryTitle:"Առաքում",
+    deliveryText:"Առաքման պայմանների և արժեքի մասին տեղեկացեք մեզանից։",
+    paymentTitle:"Վճարում",
+    paymentText:"Վճարման տարբերակները կարող եք ճշտել պատվերի ժամանակ։",
+    instagramTitle:"Միացեք մեր աշխարհին",
+    instagramText:"Հետևեք QO.NESKIN-ին Instagram-ում։",
+    popupOrder:"ՊԱՏՎԻՐԵԼ INSTAGRAM-ՈՎ",
+    description:"Այս ապրանքը QO.NESKIN մաշկի խնամքի տեսականուց է։ Բաղադրության, օգտագործման եղանակի և առանձնահատկությունների մասին մանրամասների համար գրեք մեզ Instagram-ում։"
+  },
+  ru:{
+    home:"Главная",shop:"Каталог",about:"О нас",contact:"Контакты",
+    hero:"Красота, нежность и уход каждый день",
+    discover:"ОТКРЫТЬ КОЛЛЕКЦИЮ",
+    collection:"Коллекция ухода за кожей",
+    introText:"Откройте для себя нашу коллекцию.",
+    view:"ПОДРОБНЕЕ",
+    aboutTitle:"Добро пожаловать в QO.NESKIN",
+    aboutText:"QO.NESKIN — бренд ухода за кожей, созданный для объединения красоты, нежности и заботы. Мы ценим качество, детали и приятный опыт каждого клиента.",
+    important:"Важная информация",
+    orderTitle:"Заказы",
+    orderText:"Выберите товар и напишите нам в Instagram для оформления заказа.",
+    deliveryTitle:"Доставка",
+    deliveryText:"Уточняйте условия и стоимость доставки у нас.",
+    paymentTitle:"Оплата",
+    paymentText:"Доступные способы оплаты можно уточнить при заказе.",
+    instagramTitle:"Присоединяйтесь к нашему миру",
+    instagramText:"Подписывайтесь на QO.NESKIN в Instagram.",
+    popupOrder:"ЗАКАЗАТЬ В INSTAGRAM",
+    description:"Этот продукт входит в коллекцию ухода за кожей QO.NESKIN. Для получения информации о составе и применении напишите нам в Instagram."
+  },
+  en:{
+    home:"Home",shop:"Collection",about:"About Us",contact:"Contact",
+    hero:"Beauty, elegance and care every day",
+    discover:"EXPLORE COLLECTION",
+    collection:"Skincare Collection",
+    introText:"Discover our selected collection.",
+    view:"DISCOVER MORE",
+    aboutTitle:"Welcome to QO.NESKIN",
+    aboutText:"QO.NESKIN is a skincare brand created to bring beauty, elegance and care together. We value quality, details and a pleasant experience for every customer.",
+    important:"Important Information",
+    orderTitle:"Orders",
+    orderText:"Choose your product and message us on Instagram to place your order.",
+    deliveryTitle:"Delivery",
+    deliveryText:"Contact us for delivery terms and costs.",
+    paymentTitle:"Payment",
+    paymentText:"Available payment methods can be confirmed when ordering.",
+    instagramTitle:"Join Our World",
+    instagramText:"Follow QO.NESKIN on Instagram.",
+    popupOrder:"ORDER VIA INSTAGRAM",
+    description:"This product belongs to the QO.NESKIN skincare collection. Contact us on Instagram for details about its ingredients and usage."
+  }
 };
 
-const languageSelect = document.getElementById("language");
-
-function changeLanguage(lang) {
-  document.documentElement.lang = lang;
-
-  document.querySelectorAll("[data-i18n]").forEach(element => {
-    const key = element.getAttribute("data-i18n");
-
-    if (translations[lang][key]) {
-      element.textContent = translations[lang][key];
+function setLanguage(lang){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(el=>{
+    const key=el.dataset.t;
+    if(translations[lang][key]){
+      el.textContent=translations[lang][key];
     }
   });
+  localStorage.setItem("qoneskin-language",lang);
 
-  localStorage.setItem("qoNeskinLanguage", lang);
+  if(document.getElementById("popup").classList.contains("active")){
+    document.getElementById("popupDescription").textContent=translations[lang].description;
+    document.querySelector(".popup-order").textContent=translations[lang].popupOrder;
+  }
 }
 
-languageSelect.addEventListener("change", function() {
-  changeLanguage(this.value);
-});
+const selector=document.getElementById("language");
+const saved=localStorage.getItem("qoneskin-language")||"hy";
+selector.value=saved;
+setLanguage(saved);
+selector.addEventListener("change",e=>setLanguage(e.target.value));
 
-const savedLanguage = localStorage.getItem("qoNeskinLanguage") || "hy";
-languageSelect.value = savedLanguage;
-changeLanguage(savedLanguage);
+function openProduct(index){
+  const product=products[index];
+  const lang=selector.value;
+
+  document.getElementById("popupImg").src=product.image;
+  document.getElementById("popupName").textContent=product.name;
+  document.getElementById("popupDescription").textContent=translations[lang].description;
+  document.querySelector(".popup-order").textContent=translations[lang].popupOrder;
+
+  document.getElementById("popup").classList.add("active");
+  document.body.style.overflow="hidden";
+}
+
+function closeProduct(){
+  document.getElementById("popup").classList.remove("active");
+  document.body.style.overflow="";
+}
+
+function outsideClose(event){
+  if(event.target.id==="popup")closeProduct();
+}
+
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape")closeProduct();
+});
 </script>
 
 </body>
