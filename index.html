@@ -18,7 +18,6 @@
   --dark: #30251f;
   --muted: #8b796b;
   --line: #ded2c3;
-  --white: #fffdf9;
 }
 
 * {
@@ -704,6 +703,7 @@ a {
 
 <main>
 
+  <!-- HERO -->
   <section class="hero">
     <div class="hero-content">
       <div class="hero-small" data-i18n="heroSmall">QO.NESKIN ՀԱՎԱՔԱԾՈՒ</div>
@@ -727,6 +727,7 @@ a {
     </div>
   </section>
 
+  <!-- COLLECTION -->
   <section class="section-intro" id="products">
     <div class="section-eyebrow" data-i18n="collectionSmall">ՄԵՐ ՀԱՎԱՔԱԾՈՒՆ</div>
     <h2 data-i18n="collectionTitle">Մեր տեսականին</h2>
@@ -735,6 +736,7 @@ a {
     </p>
   </section>
 
+  <!-- 9 PRODUCTS -->
   <section class="products-section">
     <div class="products-grid">
 
@@ -826,9 +828,22 @@ a {
         </div>
       </article>
 
+      <!-- PRODUCT 9: ՍԻՐՈ ԼԵԶՈՒ -->
+      <article class="product-card" onclick="openProduct(8)">
+        <div class="product-image">
+          <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331868.jpg?v=1797531957" alt="Սիրո լեզու">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Սիրո լեզու</h3>
+          <div class="product-price">10.000 ֏</div>
+          <span class="product-more" data-i18n="viewProduct">ԴԻՏԵԼ</span>
+        </div>
+      </article>
+
     </div>
   </section>
 
+  <!-- ABOUT BRAND -->
   <section class="brand-section">
     <div class="brand-label">QO.NESKIN</div>
     <h2 data-i18n="brandTitle">Քո ոճը՝ քո նրբագեղությունը</h2>
@@ -839,6 +854,7 @@ a {
     </p>
   </section>
 
+  <!-- INFORMATION -->
   <section class="info-section">
     <h2 class="info-title" data-i18n="infoTitle">Կարևոր տեղեկություն</h2>
 
@@ -866,6 +882,7 @@ a {
     </div>
   </section>
 
+  <!-- INSTAGRAM -->
   <section class="instagram-section">
     <h2 data-i18n="instagramTitle">Միացիր մեր աշխարհին</h2>
     <p data-i18n="instagramText">
@@ -889,6 +906,7 @@ a {
   <p>© 2026 QO.NESKIN. All rights reserved.</p>
 </footer>
 
+<!-- PRODUCT MODAL -->
 <div class="modal" id="productModal" onclick="closeOutside(event)">
   <div class="modal-content">
     <button class="modal-close" onclick="closeModal()" aria-label="Փակել">&times;</button>
@@ -1011,7 +1029,7 @@ function setLanguage(language, button) {
   document.documentElement.lang = language;
 }
 
-/* PRODUCT DATA: ՀԱՅԵՐԵՆ ԱՆՈՒՆՆԵՐ */
+/* ALL 9 PRODUCTS */
 
 const products = [
   {
@@ -1045,6 +1063,10 @@ const products = [
   {
     name: "Ամպի չափ",
     image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331575.jpg?v=1797528307"
+  },
+  {
+    name: "Սիրո լեզու",
+    image: "https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5269686862744331868.jpg?v=1797531957"
   }
 ];
 
